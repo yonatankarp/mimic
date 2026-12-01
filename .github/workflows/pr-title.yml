@@ -10,6 +10,6 @@ permissions: {}
 
 jobs:
   title:
-    uses: yonatankarp/github-actions/.github/workflows/pr-title.yml@c66336fc582ba643289bdc6604ff1ec58db7905f # v2
+    uses: yonatankarp/github-actions/.github/workflows/pr-title.yml@dc73300194df30aae2d2f3130aa86d571ed25d88 # v2
     with:
       kinds: feat,change,fix,docs,chore,ci,test,refactor
