@@ -173,7 +173,7 @@ jobs:
       - name: Release notes
         # Written from the pull requests merged since the last version, or release-notes/<version>.md
         # word for word when there is one. A `(cli)` pull request goes under In Terminal.
-        uses: yonatankarp/github-actions/.github/actions/release-notes@c66336fc582ba643289bdc6604ff1ec58db7905f # v2
+        uses: yonatankarp/github-actions/.github/actions/release-notes@dc73300194df30aae2d2f3130aa86d571ed25d88 # v2
         env:
           GH_TOKEN: ${{ github.token }}
         with:
